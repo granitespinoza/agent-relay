@@ -1,0 +1,9 @@
+{
+  "tarea": "Portfolio QA: services page",
+  "intento": "qa-services-v1",
+  "estado": "esperando_aprobacion",
+  "progresoUtc": "2026-12-09T22:40:47+00:00",
+  "plazoSegundos": 420,
+  "ejecucion": "detenida",
+  "siguientePaso": "Supervisor: review 08-QA-SERVICES.md and apply the accepted changes."
+}
